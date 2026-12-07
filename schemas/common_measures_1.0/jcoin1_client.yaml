@@ -12,7 +12,7 @@ missingValues:
 - Not collected
 - Missing in error
 - Confidential
-fieldsMatch: superset
+fieldsMatch: partial
 jcoin:schemaType: Client
 fields:
 - name: jdc_person_id
