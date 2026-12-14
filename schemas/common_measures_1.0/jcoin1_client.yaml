@@ -1003,7 +1003,7 @@ fields:
   jcoin:followup: true
   jcoin:originalName: D8
   jcoin:skipIf: 'wrk_schl_chkall != True'
-- name: wkrstat_parttime
+- name: wrkstat_parttime
   type: boolean
   trueValues:
   - 'Checked'
@@ -1031,7 +1031,7 @@ fields:
   jcoin:followup: true
   jcoin:originalName: D8
   jcoin:skipIf: 'wrk_schl_chkall != True'
-- name: wkrstat_onleave
+- name: wrkstat_onleave
   type: boolean
   trueValues:
   - 'Checked'
@@ -1129,7 +1129,7 @@ fields:
   jcoin:followup: true
   jcoin:originalName: D8
   jcoin:skipIf: 'wrk_schl_chkall != True'
-- name: wkrstat_retired
+- name: wrkstat_retired
   type: boolean
   trueValues:
   - 'Checked'
@@ -1143,7 +1143,7 @@ fields:
   jcoin:followup: true
   jcoin:originalName: D8
   jcoin:skipIf: 'wrk_schl_chkall != True'
-- name: wkrstat_jail
+- name: wrkstat_jail
   type: boolean
   trueValues:
   - 'Checked'
@@ -1185,7 +1185,7 @@ fields:
   jcoin:followup: true
   jcoin:originalName: D8
   jcoin:skipIf: 'wrk_schl_chkall != True'
-- name: wkrstat_volunteer
+- name: wrkstat_volunteer
   type: boolean
   trueValues:
   - 'Checked'
@@ -1199,7 +1199,7 @@ fields:
   jcoin:followup: true
   jcoin:originalName: D8
   jcoin:skipIf: 'wrk_schl_chkall != True'
-- name: wkrstat_other
+- name: wrkstat_other
   type: boolean
   trueValues:
   - 'Checked'
