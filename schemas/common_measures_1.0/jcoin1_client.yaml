@@ -840,7 +840,7 @@ fields:
   - 'Yes'
   falseValues:
   - 'No'
-  title: Other non-employmnet income sources
+  title: Other non-employment income sources
   description: '[During the past xx days (since last assessment), did your household
     receive any other non-employment income sources like retirement, pension, alimony,
     child support, or interest?] The next few questions are about your HOUSEHOLD in
@@ -2229,7 +2229,7 @@ fields:
   jcoin:originalName: P8a
 - name: pain_work_around_house
   type: string
-  title: Pain inteference with home work
+  title: Pain interference with home work
   description: '[...How much did pain interfere with work around the home? ] In the
     past 7 days...'
   constraints:
